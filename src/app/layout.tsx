@@ -3,7 +3,9 @@ import { headers } from 'next/headers';
 import Link from 'next/link';
 import './globals.css';
 import './public-demo.css';
-export const metadata:Metadata={title:"Sales Call Copilot | Pixel AI Solutions",description:"Sales Call Copilot interactive workflow demo by Pixel AI Solutions.",icons:{icon:'/pixel-p.svg'}};
+export const metadata:Metadata={title:"Sales Call Copilot | Pixel AI Solutions",description:"Try it live with sample data. Turn call transcripts into useful summaries, proposed next steps and follow-up drafts. Review the evidence before updating a deal.",
+  // The vercel.app address serves the same page, so search engines are pointed at this one.
+  alternates:{canonical:'https://pixelaisolutions.com/sales-call-intelligence/'},icons:{icon:'/pixel-p.svg'}};
 const NAV=[
   { href: "/", label: "Call library" },
   { href: "/coaching", label: "Coaching" },
