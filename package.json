@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint",
     "seed": "tsx prisma/seed.ts",
-    "test": "tsx --test tests/audio.test.ts tests/live-access.test.ts tests/public-demo.test.mjs tests/sample.test.ts"
+    "test": "tsx --test tests/audio.test.ts tests/live-access.test.ts tests/public-demo.test.mjs tests/sample.test.ts tests/ai-busy.test.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
